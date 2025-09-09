@@ -1,0 +1,131 @@
+body{
+    background-color: beige;
+}
+
+#topbar{
+    background-color: #106eea;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px ;
+}
+
+#topbar a{
+    color: white;
+    text-decoration: none;
+}
+
+#topbar i{
+    margin-left: 10px;
+}
+
+#menu{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#menu a{
+    color: black;
+    text-decoration: none;
+}
+
+.textomediano{
+    font-size: 30px !important;
+    font-weight: bold;
+}
+
+#hero{
+    background-image: url("../img/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+}
+
+.azulito{
+    color: #106eea;
+}
+
+.sombras{
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+#info-extra{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.margen{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+.icono-grande{
+    font-size: 50px;
+    color: #106eea;
+}
+.margen_30{
+    margin: 30px;
+}
+
+.margen_lados{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.titulo_peque{
+    color: #034dae;
+    font-weight: bold;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#About_us{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color:#dedede ;
+}
+
+.marge_10{
+    margin-right: 20px;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.margen_10{
+    margin-left: 40px;
+}
+
+#footer{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#servicepag{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-color: #1c79f3;
+    color: aliceblue;
+    text-align: center;
+}
+
+.margen_ladosinterior_20{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.margen_arriba_20{
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.margen_cartitas{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 10PX;
+    padding-right: 10px;
+}
